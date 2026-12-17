@@ -23,8 +23,8 @@ In the following countries, the [full version](https://sites.google.com/view/vus
 ## Supported Kodi Addons:
 ### Youtube, Rumble, Odysee, Bitchute, Amazon Prime, Joyn, Twitch, Kick 
 
-## Supported Android TV Apps (Vushio Full version):
-### Youtube, VLC, Amazon Prime, Joyn, Twitch, Kick
+## Supported Android TV Apps:
+### Youtube, Smarttube, VLC, Amazon Prime, Joyn, Twitch, Kick, Webbrowser for Rumble, Bitchute, Odysee
 
 <div align="center">
   <img src="1.png" width="20%" height="400"/>
