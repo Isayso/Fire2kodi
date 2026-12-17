@@ -1,4 +1,4 @@
-# Fire2kodi
+# Vushio Open (Fire2kodi)
 
 ## Further development at [Codeberg](https://codeberg.org/Isayso) Also on F-Droid IzzyOnDroid Repo 
 
@@ -8,9 +8,20 @@ This app translates links from web for various video Addons.
 
 ## Supported Kodi Addons:
 ### Youtube, Rumble, Odysee, Bitchute, Amazon Prime, Joyn, Twitch, Kick 
-
-For US, CA and UK citizens you can get the full version of [Vushio](https://sites.google.com/view/vushioapp/startseite) which also sends video links to Android/Google TVs on Google Play Store:   
+    
+  
+# Vushio (full version)
+In the following countries, the [full version](https://sites.google.com/view/vushioapp/startseite) with Android TV and network SMB device support is available:
+- United States
+- Great Britain
+- Canada
+- Germany
+- Austria
+ 
 [Google Play Store](https://play.google.com/store/apps/details?id=com.vushio.app)
+
+## Supported Kodi Addons:
+### Youtube, Rumble, Odysee, Bitchute, Amazon Prime, Joyn, Twitch, Kick 
 
 ## Supported Android TV Apps (Vushio Full version):
 ### Youtube, VLC, Amazon Prime, Joyn, Twitch, Kick
