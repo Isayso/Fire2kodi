@@ -17,8 +17,11 @@ In the following countries, the [full version](https://sites.google.com/view/vus
 - Canada
 - Germany
 - Austria
+- 
+ <a href="https://play.google.com/store/apps/details?id=com.vushio.app" target="_blank">
+  <img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png" height="80"/>
+</a> 
  
-[Google Play Store](https://play.google.com/store/apps/details?id=com.vushio.app)
 
 ## Supported Kodi Addons:
 ### Youtube, Rumble, Odysee, Bitchute, Amazon Prime, Joyn, Twitch, Kick 
